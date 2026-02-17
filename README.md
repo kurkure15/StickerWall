@@ -2,8 +2,6 @@
 
 A holographic fridge magnet app built with SwiftUI. Peel stickers from a tray, slap them on a retro fridge, and watch them shimmer as you tilt your phone.
 
-https://github.com/user-attachments/assets/YOUR_VIDEO_HERE
-
 ## How the Holographic Effect Works
 
 Each sticker is a stack of 7 layers:
